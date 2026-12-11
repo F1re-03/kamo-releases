@@ -1,5 +1,9 @@
 # Kamo 刻幕
 
+[中文](#中文) · [English](#english)
+
+<a id="中文"></a>
+
 把常用网站和多个 AI 放进同一个窗口的工作台。左边开网页应用，右边同时和 ChatGPT、Claude、Gemini 等 AI 聊天，不用在一堆浏览器标签之间来回切。
 
 ![Kamo 电脑版 深色](kamo-desktop-dark.png)
@@ -40,3 +44,44 @@
 ## 更新
 
 Windows 版会每天自动检查一次这里的新版本，也可以在 设置 → 关于 → 检查更新 手动检查。
+
+---
+
+<a id="english"></a>
+
+## English
+
+Kamo is a workspace that puts your everyday websites and several AI assistants in one window. Open web apps on the left and chat with ChatGPT, Claude, Gemini and more on the right, without juggling browser tabs.
+
+### Features
+
+- **Web app sidebar**: pin the sites you use (TikTok, Gmail, X, GitHub, YouTube…) and open them in one click.
+- **Multiple accounts**: sign in to the same site with several accounts; each one keeps its own login.
+- **Split view + AI assistant**: browse on one side and talk to AI on the other, using the official web version or your own API key.
+- **AI group chat**: put several AIs in one chat, let them take turns or build on each other, and @ one to ask it directly.
+- **Home**: search box, favorite sites and a sticky note, ready when you open the app.
+- **Command palette**: Ctrl + K to open sites and switch features fast.
+- **Dark and light themes**, a liquid-glass look, and notifications when a task finishes.
+- **Privacy**: AI only uses the API settings you enter. Kamo ships no built-in keys, and exported settings never include your keys.
+
+### Mobile
+
+Android and iPhone are supported with a layout made for phones: an app bar on top, and a bottom bar to switch between Apps and Assistant.
+
+### Download
+
+Get the latest version from [Releases](../../releases/latest):
+
+| System | File | Notes |
+| --- | --- | --- |
+| Windows 10 / 11 (64-bit) | `Kamo-Setup-x.x.x.exe` | Double-click to install; a Kamo icon appears on the desktop |
+| Android | `Kamo-x.x.x.apk` | Download and install |
+| iPhone | `Kamo-x.x.x.ipa` | Sign and install it yourself with Sideloadly, AltStore or TrollStore |
+
+**"Windows protected your PC"**: click "More info" → "Run anyway". The installer isn't code-signed yet, so this is expected.
+
+**Closes right after opening**: open "Kamo 兼容模式" (compatibility mode) from the Start menu. If it still fails, type `%APPDATA%` in the File Explorer address bar, open the folder starting with Kamo, and send the `kamo-crash.log` inside to the author.
+
+### Updates
+
+The Windows app checks this page for a new version once a day. You can also check by hand in Settings → About → Check for updates.
