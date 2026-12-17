@@ -1,23 +1,21 @@
 # Kamo 刻幕
 
-## 最新版本 1.0.29（2026-12-14）
+Kamo 把常用网站、多账号和 AI 助手放在同一个窗口。读资料时可以左边看原文、右边问 AI。想比较不同回答时，打开工作台，把几个助手并排放在一起。
 
-- AI 控制（默认关闭）：右侧栏 AI 网站可以按授权操作 Kamo（标签、分屏、设置、会话、内置浏览器、ai-space 文件夹），只在本机运行，禁止内网地址，全程有日志和停止按钮
-- 订阅代理：内置 mihomo（Clash Meta）核心，支持订阅链接、选节点、测速
-- 代理支持账号密码（socks5 / http）
-- 技能与插件库：内置助手共用的技能和 MCP 插件
-- 内置浏览器工具、桌面工具面板（会话分组、草稿、撤销、下载取消）
-- Google 登录修复
-- 下载：Windows 安装包见 Releases 里的 v1.0.29；安卓 / iPhone 仍是 v1.0.17
+[下载 Windows x64 安装包](https://github.com/F1re-03/kamo-releases/releases/download/v1.0.30/Kamo-Setup-1.0.30.exe) · [完整更新说明](https://github.com/F1re-03/kamo-releases/releases/tag/v1.0.30) · [English](#english)
 
-完整更新内容见 Releases。
+## 1.0.30 更新 · 2026-12-18
 
+上一版加入了 AI 控制、技能与 MCP 插件、桌面工具。这次重点是同时使用多个助手时，怎样少切窗口、少占资源。
 
-[中文](#中文) · [English](#english)
+- **AI 工作台**　最多同时显示 4 个窗格，可混排 AI 网页和 API 助手，支持多账号、拖动分隔条、浮窗和全屏。「同时提问」只发给选中的 API 助手，不会把问题发给旁边的网页。
+- **网页资源管理**　点工作台的「资源」查看网页进程的 CPU 和内存工作集，可单独休眠、唤醒。相同 PID 的用量共享，不能重复相加。休眠会暂停网页任务，请等回复或上传结束后再用。
+- **启动与长对话**　普通后台网页按需恢复，长对话先加载最近 60 条，可向前查看历史。搜索仍能定位到旧消息。流式回复合并刷新。
+- **三档性能设置**　自动档在工作台同时显示至少两个网页时精简特效，均衡档保留特效，流畅档持续精简。设置里也能看到兼容模式是否关闭了 GPU 加速。
+- **助手和工具栏**　可搜索、收藏、分组管理助手。顶部「•••」可调整工具顺序和显示项目，愿望池默认放在这里。通用设置增加常用入口和最近修改。
+- **外观与交互**　白天和夜晚分别保存背景配色，玻璃透明度和雾度可独立调整。修复弹窗打开后透明度突变、滚动时顶栏变暗的问题。
 
 <a id="中文"></a>
-
-把常用网站和多个 AI 放进同一个窗口的工作台。左边开网页应用，右边同时和 ChatGPT、Claude、Gemini 等 AI 聊天，不用在一堆浏览器标签之间来回切。
 
 ![Kamo 电脑版 深色](kamo-desktop-dark.png)
 
@@ -53,7 +51,7 @@
 | Android | `Kamo-x.x.x.apk` | 下载后直接安装（目前最新在 [v1.0.17](../../releases/tag/v1.0.17)） |
 | iPhone | `Kamo-x.x.x.ipa` | 需要用 Sideloadly / AltStore / TrollStore 自己签名安装（目前最新在 [v1.0.17](../../releases/tag/v1.0.17)） |
 
-**Windows 提示「已保护你的电脑」**：点「更多信息」→「仍要运行」。安装包还没有签名，这是正常的。
+**安装提示**　请先保存工作并退出 Kamo。安装包未签名，请核对发布页上的 SHA-256。
 
 **打开就闪退**：在开始菜单打开「Kamo 兼容模式」（也可以在 设置 → 关于 里开关兼容模式）。还不行的话，在资源管理器地址栏输入 `%APPDATA%\Kamo 刻幕` 回车（或 `%APPDATA%\Kamo`），把里面的 `kamo-crash.log` 发给作者。
 
@@ -68,6 +66,8 @@ Windows 版会每天自动检查一次这里的新版本，也可以在 设置 �
 ## English
 
 Kamo is a workspace that puts your everyday websites and several AI assistants in one window. Open web apps on the left and chat with ChatGPT, Claude, Gemini and more on the right, without juggling browser tabs.
+
+[Windows 1.0.30 release notes](https://github.com/F1re-03/kamo-releases/releases/tag/v1.0.30) · Up to four AI panes, per-page sleep controls, performance profiles and separate light and dark palettes.
 
 ### Features
 
@@ -97,7 +97,7 @@ Get the latest version from [Releases](../../releases/latest):
 | Android | `Kamo-x.x.x.apk` | Download and install (latest is in [v1.0.17](../../releases/tag/v1.0.17)) |
 | iPhone | `Kamo-x.x.x.ipa` | Sign and install it yourself with Sideloadly, AltStore or TrollStore (latest is in [v1.0.17](../../releases/tag/v1.0.17)) |
 
-**"Windows protected your PC"**: click "More info" → "Run anyway". The installer isn't code-signed yet, so this is expected.
+**Installation** Save your work and quit Kamo first. The installer is unsigned. Check its SHA-256 against the release notes.
 
 **Closes right after opening**: open "Kamo 兼容模式" (compatibility mode) from the Start menu (you can also toggle it in Settings → About). If it still fails, type `%APPDATA%\Kamo 刻幕` (or `%APPDATA%\Kamo`) in the File Explorer address bar and send the `kamo-crash.log` inside to the author.
 
